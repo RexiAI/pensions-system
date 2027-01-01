@@ -3,6 +3,7 @@ import { LOCALES } from '../../content/types';
 import type { CountryLocaleContent } from '../../content/types';
 import { publicPathFor } from '../../seo/routes';
 import { SOURCE_DECLARATIONS } from '../../sources/types';
+import { CopyrightYear } from './CopyrightYear';
 
 export interface SiteFooterProps {
   content: CountryLocaleContent;
@@ -64,6 +65,9 @@ export function SiteFooter({ content }: SiteFooterProps) {
       <FooterSources content={content} />
       <div>
         <FooterContact content={content} />
+        <p>
+          © <CopyrightYear /> RexiAI.
+        </p>
       </div>
     </footer>
   );
